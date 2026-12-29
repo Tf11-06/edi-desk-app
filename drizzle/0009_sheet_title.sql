@@ -1,0 +1,1 @@
+ALTER TABLE "sheet_destination" ADD COLUMN "spreadsheet_title" text;

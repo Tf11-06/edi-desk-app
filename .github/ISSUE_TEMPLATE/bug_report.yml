@@ -1,0 +1,50 @@
+name: Bug report
+description: Something works differently from how the docs say it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For a security problem, do not open an issue. See SECURITY.md.
+        **Never attach a real deduction PDF or a screenshot of one.** Change the names, numbers and amounts first.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Convert the 6 sample documents
+        2. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - Setup or pnpm dev
+        - Sign-up or sign-in
+        - Convert
+        - A total that is wrong
+        - History
+        - Excel or CSV export
+        - Google Sheets
+        - Settings
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Browser, OS and Node version
+  - type: textarea
+    id: logs
+    attributes:
+      label: Terminal output
+      description: Remove any secrets.
+      render: text

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+pnpm-lock.yaml linguist-generated
+drizzle/meta/** linguist-generated

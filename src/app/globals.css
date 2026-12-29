@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  /* The annual report: deep spruce fields, cool paper, one signal colour for figures that reconcile. */
+  --color-spruce: #0d2b25;
+  --color-spruce-700: #081f1a;
+  --color-spruce-500: #2e5a4f;
+  --color-spruce-soft: #e7ede9;
+  --color-paper: #f5f6f2;
+  --color-ink: #0f1714;
+  --color-muted: #586460;
+  --color-line: #dbe0db;
+  --color-highlighter: #d9f45c;
+  --color-signal: #d9f45c;
+  --color-amber: #8a4b00;
+  --color-amber-soft: #fbefdc;
+  --color-danger: #b42318;
+  --color-danger-soft: #fdecea;
+  --font-sans: var(--font-schibsted), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-schibsted), ui-sans-serif, system-ui, sans-serif;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+  color-scheme: light;
+}
+
+.font-mono,
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-highlighter);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-spruce-500);
+  outline-offset: 2px;
+}
+
+input,
+textarea {
+  caret-color: var(--color-spruce);
+}
+
+* {
+  scrollbar-color: #b9c6c2 transparent;
+}
+
+/* The signature: a reconciled total carries the accountant's double rule and a signal dot. */
+.swipe {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 3px;
+}
+.swipe::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 4px;
+  border-top: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform-origin: right center;
+}
+.swipe::before {
+  content: "";
+  position: absolute;
+  left: -12px;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin-top: -5px;
+  border-radius: 50%;
+  background: #8fb31f;
+}
+.swipe-in::after {
+  animation: rule-draw 620ms var(--ease-out-expo) both;
+}
+@keyframes rule-draw {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .swipe-in::after {
+    animation: none;
+  }
+}

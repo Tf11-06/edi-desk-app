@@ -1,0 +1,76 @@
+{
+  "name": "edi-desk-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turns retailer EDI 812 deduction PDFs into Excel, CSV or Google Sheets rows, and checks every total.",
+  "license": "MIT",
+  "author": "Tai Feldman (https://github.com/Tf11-06)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tf11-06/edi-desk-app.git"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "predev": "node scripts/setup-env.mjs",
+    "dev": "mkdir -p .data && pglite-server --db=.data/pglite --port=54329 --max-connections=4 --include-database-url --run=./scripts/dev-app.sh",
+    "build": "next build --turbopack",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "vitest run",
+    "dev:app": "next dev --turbopack --hostname localhost --port 3417",
+    "draft": "tsx --env-file-if-exists=.env.local scripts/dev/claude-draft.ts",
+    "invite": "tsx --env-file-if-exists=.env.local scripts/invite.mts",
+    "samples": "tsx scripts/make-samples.ts",
+    "typecheck": "tsc --noEmit",
+    "check": "pnpm lint && pnpm typecheck && pnpm test"
+  },
+  "dependencies": {
+    "better-auth": "^1.7.32",
+    "drizzle-orm": "^0.45.4",
+    "exceljs": "^4.4.0",
+    "lucide-react": "^1.60.0",
+    "next": "15.5.31",
+    "postgres": "^3.4.9",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "unpdf": "^1.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^0.135.0",
+    "@electric-sql/pglite": "^0.5.10",
+    "@electric-sql/pglite-socket": "^0.2.13",
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "drizzle-kit": "^0.31.11",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.31",
+    "tailwindcss": "^4",
+    "tsx": "^4.23.15",
+    "typescript": "^5",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "unrs-resolver"
+    ],
+    "overrides": {
+      "postcss@<8.5.23": "^8.5.23",
+      "exceljs>uuid": "^11.1.1",
+      "exceljs>unzipper": "^0.12.5",
+      "semver@>=7 <7.8.6": "^7.8.6",
+      "@esbuild-kit/core-utils>esbuild": "^0.25.0",
+      "cross-spawn@>=7 <7.1.1": "^7.1.1",
+      "semver@>=6 <6.3.2": "^6.3.2",
+      "minimatch@>=7 <11.0.8": "^11.0.8"
+    }
+  }
+}

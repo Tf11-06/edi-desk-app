@@ -1,0 +1,92 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2575 >>
+stream
+0.93 g 39 484 534 30 re f
+0 g
+1.2 w 39 710 m 573 710 l S
+0.5 w 39 612 m 573 612 l S
+0.5 w 39 514 m 573 514 l S
+0.5 w 39 484 m 573 484 l S
+0.25 w 39 448 m 573 448 l S
+BT
+0 g /F2 9 Tf 1 0 0 1 39 746 Tm (WALMART INC.) Tj
+0.35 g /F1 6 Tf 1 0 0 1 39 736 Tm (EDI DOCUMENT EXPORT) Tj
+0 g /F2 13 Tf 1 0 0 1 39 718 Tm (Credit/Debit Adjustment) Tj
+0 g /F2 10 Tf 1 0 0 1 39 694 Tm (812) Tj
+0 g /F1 7 Tf 1 0 0 1 39 674 Tm (ADJUSTMENT NUMBER:) Tj
+0 g /F1 7 Tf 1 0 0 1 173 674 Tm (5530021) Tj
+0 g /F1 7 Tf 1 0 0 1 39 664 Tm (AMOUNT:) Tj
+0 g /F1 7 Tf 1 0 0 1 173 664 Tm (64.75) Tj
+0 g /F1 7 Tf 1 0 0 1 39 654 Tm (HANDLING:) Tj
+0 g /F1 7 Tf 1 0 0 1 173 654 Tm (A - Off Invoice) Tj
+0 g /F1 7 Tf 1 0 0 1 39 644 Tm (CREDIT DEBIT:) Tj
+0 g /F1 7 Tf 1 0 0 1 173 644 Tm (D - Debit) Tj
+0 g /F1 7 Tf 1 0 0 1 39 633 Tm (INVOICE NUMBER / ORDER NUMBER:) Tj
+0 g /F1 7 Tf 1 0 0 1 173 633 Tm (40166 / 2938841107) Tj
+0 g /F1 7 Tf 1 0 0 1 39 623 Tm (INVOICE DATE / PO DATE:) Tj
+0 g /F1 7 Tf 1 0 0 1 173 623 Tm (2026-02-14 / 2026-02-12) Tj
+0 g /F1 7 Tf 1 0 0 1 315 727 Tm (ADJUSTMENT DATE:) Tj
+0 g /F1 7 Tf 1 0 0 1 315 719 Tm (2026-03-09) Tj
+0 g /F1 7 Tf 1 0 0 1 315 685 Tm (VENDOR NUMBER:) Tj
+0 g /F1 7 Tf 1 0 0 1 315 676 Tm (662210) Tj
+0 g /F1 7 Tf 1 0 0 1 315 668 Tm (009) Tj
+0 g /F1 7 Tf 1 0 0 1 430 681 Tm (DEPARTMENT NUMBER:) Tj
+0 g /F1 7 Tf 1 0 0 1 430 672 Tm (14) Tj
+0 g /F1 7 Tf 1 0 0 1 315 646 Tm (RETURNED GOODS:) Tj
+0 g /F1 7 Tf 1 0 0 1 57 495 Tm (SKU) Tj
+0 g /F1 7 Tf 1 0 0 1 101 499 Tm (VENDOR) Tj
+0 g /F1 7 Tf 1 0 0 1 101 491 Tm (PART #) Tj
+0 g /F1 7 Tf 1 0 0 1 131 499 Tm (UPC) Tj
+0 g /F1 7 Tf 1 0 0 1 157 499 Tm (ADJUSTMENT) Tj
+0 g /F1 7 Tf 1 0 0 1 157 491 Tm (REASON) Tj
+0 g /F1 7 Tf 1 0 0 1 208 503 Tm (DESCRIPTION) Tj
+0 g /F1 7 Tf 1 0 0 1 248 499 Tm (SELLERS) Tj
+0 g /F1 7 Tf 1 0 0 1 248 491 Tm (INVOICE) Tj
+0 g /F1 7 Tf 1 0 0 1 292 499 Tm (CREDIT) Tj
+0 g /F1 7 Tf 1 0 0 1 292 491 Tm (DEBIT) Tj
+0 g /F1 7 Tf 1 0 0 1 327 495 Tm (QTY) Tj
+0 g /F1 7 Tf 1 0 0 1 434 499 Tm (UNIT PRICE) Tj
+0 g /F1 7 Tf 1 0 0 1 516 507 Tm (UNIT) Tj
+0 g /F1 7 Tf 1 0 0 1 547 499 Tm (ITEM) Tj
+0 g /F1 7 Tf 1 0 0 1 547 491 Tm (TOTAL) Tj
+0 g /F1 7 Tf 1 0 0 1 157 462 Tm (Allowance) Tj
+0 g /F1 7 Tf 1 0 0 1 248 462 Tm (40166) Tj
+0 g /F1 7 Tf 1 0 0 1 292 467 Tm (D -) Tj
+0 g /F1 7 Tf 1 0 0 1 292 457 Tm (Debit) Tj
+0 g /F1 7 Tf 1 0 0 1 547 462 Tm (64.75) Tj
+0 g /F2 7 Tf 1 0 0 1 38 418 Tm (ALLOWANCE AND CHARGES INFORMATION:) Tj
+0 g /F1 7 Tf 1 0 0 1 38 396 Tm (ST - StoreNumber: 3307) Tj
+0.35 g /F1 6 Tf 1 0 0 1 39 32 Tm (Sample document generated for EDI Desk. All companies, numbers and amounts are fictitious.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002878 00000 n 
+0000002948 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3023
+%%EOF

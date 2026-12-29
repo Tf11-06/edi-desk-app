@@ -1,0 +1,51 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 701 >>
+stream
+0 g
+1.2 w 39 710 m 573 710 l S
+BT
+0 g /F2 9 Tf 1 0 0 1 39 746 Tm (NORTHWIND HARDWARE SUPPLY) Tj
+0 g /F2 13 Tf 1 0 0 1 39 718 Tm (Invoice) Tj
+0 g /F2 10 Tf 1 0 0 1 39 694 Tm (810) Tj
+0 g /F1 7 Tf 1 0 0 1 39 674 Tm (INVOICE NUMBER:) Tj
+0 g /F1 7 Tf 1 0 0 1 173 674 Tm (INV-20931) Tj
+0 g /F1 7 Tf 1 0 0 1 39 664 Tm (INVOICE DATE:) Tj
+0 g /F1 7 Tf 1 0 0 1 173 664 Tm (2026-03-02) Tj
+0 g /F1 7 Tf 1 0 0 1 39 654 Tm (PO NUMBER:) Tj
+0 g /F1 7 Tf 1 0 0 1 173 654 Tm (4500918273) Tj
+0 g /F1 7 Tf 1 0 0 1 39 644 Tm (TOTAL AMOUNT:) Tj
+0 g /F1 7 Tf 1 0 0 1 173 644 Tm (1,284.00) Tj
+0.35 g /F1 6 Tf 1 0 0 1 39 32 Tm (Sample document generated for EDI Desk. All companies, numbers and amounts are fictitious.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001003 00000 n 
+0000001073 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1148
+%%EOF
